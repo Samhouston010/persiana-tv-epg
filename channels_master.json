@@ -24,6 +24,14 @@
     "sepehr_channel_id": null
   },
   {
+    "name": "شبکه 4",
+    "tvg_id": "",
+    "group": "سراسری",
+    "logo": "https://static.telewebion.ir/channelsLogo/MTc1NzNhNjAxNjlhNDA4NzRhZjYzMzNhNjk2OWY2ZWIyY2JjNTEzM2ZjOTk2ZjViNjUwMTg3YjQ1OGJkMzZmOA/default",
+    "telewebion_slug": "tv4",
+    "sepehr_channel_id": null
+  },
+  {
     "name": "خبر",
     "tvg_id": "",
     "group": "سراسری",
@@ -45,14 +53,6 @@
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/592f762d-695f-42bc-912f-ecc98546d6b5/default",
     "telewebion_slug": "varzesh",
-    "sepehr_channel_id": null
-  },
-  {
-    "name": "شبکه 4",
-    "tvg_id": "",
-    "group": "سراسری",
-    "logo": "https://static.telewebion.ir/channelsLogo/MTc1NzNhNjAxNjlhNDA4NzRhZjYzMzNhNjk2OWY2ZWIyY2JjNTEzM2ZjOTk2ZjViNjUwMTg3YjQ1OGJkMzZmOA/default",
-    "telewebion_slug": "tv4",
     "sepehr_channel_id": null
   },
   {
@@ -424,19 +424,19 @@
     "sepehr_channel_id": null
   },
   {
+    "name": "اکو ۲۰۲۶ - تهران",
+    "tvg_id": "",
+    "group": "تلوبیون",
+    "logo": "https://static.telewebion.ir/channelsLogo/channelsLogo/6363cdfc-8540-4027-b5db-23db5d80caf2/default",
+    "telewebion_slug": "eco2026tehran",
+    "sepehr_channel_id": null
+  },
+  {
     "name": "مثبت یک",
     "tvg_id": "",
     "group": "تلوبیون",
     "logo": "https://static.telewebion.ir/channelsLogo/1a4aba4f-bb6e-410c-b3e9-79dcf0136938/default",
     "telewebion_slug": "tv1plus",
-    "sepehr_channel_id": null
-  },
-  {
-    "name": "آرا",
-    "tvg_id": "",
-    "group": "تلوبیون",
-    "logo": "https://static.telewebion.ir/channelsLogo/ZWE1OWZhYTEwODJhNjRlNDkzMmZhODM1MWU4NTEyN2FiMGM3NTk1MzFjY2I2ZTY0ZmMzNDQxZTMwNzc0NTI4Nw/default",
-    "telewebion_slug": "ara",
     "sepehr_channel_id": null
   },
   {
