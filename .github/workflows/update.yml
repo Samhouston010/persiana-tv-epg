@@ -27,10 +27,16 @@ jobs:
       - name: Run update_with_iptvorg
         run: python update_with_iptvorg.py
 
+      - name: Rebuild final.m3u (published playlist)
+        run: python merge_final.py
+
+      - name: Refresh final.xml.gz (published EPG)
+        run: cp all.xml.gz final.xml.gz
+
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add all.m3u
+          git add all.m3u final.m3u final.xml.gz
           git diff --cached --quiet || git commit -m "Auto-update - $(date -u '+%Y-%m-%d %H:%M UTC')"
           git push
