@@ -9,7 +9,7 @@
   },
   {
     "name": "شبکه 2",
-    "tvg_id": "",
+    "tvg_id": "IRIB2.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/MzYyMzM1NmVhYjc5MmZlY2ZmNzJlMGY3ZmJjZjc5Y2UwNDkyODQxNDU4YzU5MjE0MzFlYjg4NWM4NDZiNzA5NA/default",
     "telewebion_slug": "tv2",
@@ -25,7 +25,7 @@
   },
   {
     "name": "شبکه 4",
-    "tvg_id": "",
+    "tvg_id": "IRIB4.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/MTc1NzNhNjAxNjlhNDA4NzRhZjYzMzNhNjk2OWY2ZWIyY2JjNTEzM2ZjOTk2ZjViNjUwMTg3YjQ1OGJkMzZmOA/default",
     "telewebion_slug": "tv4",
@@ -33,7 +33,7 @@
   },
   {
     "name": "خبر",
-    "tvg_id": "",
+    "tvg_id": "IRINN.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/YjZjYTVlY2I2MGU2ZjNjOTEzZGRlYTFmODE5YTc2OGQ0M2YxMTMzNGQ5NTZiMTFmZDhiYzIzZjVkNWViZjg2Zg/default",
     "telewebion_slug": "irinn",
@@ -41,7 +41,7 @@
   },
   {
     "name": "نسیم",
-    "tvg_id": "",
+    "tvg_id": "Nasim.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/NWMwZWI1N2NiNTgzZjVhYjViNmMxNTYzZjQ0ODczZTMwZWEyZWQyMDJlN2RjMmIwNTUzYmE4NTFiZDljYzQwOQ/default",
     "telewebion_slug": "nasim",
@@ -49,7 +49,7 @@
   },
   {
     "name": "ورزش",
-    "tvg_id": "",
+    "tvg_id": "VarzeshTV.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/592f762d-695f-42bc-912f-ecc98546d6b5/default",
     "telewebion_slug": "varzesh",
@@ -57,7 +57,7 @@
   },
   {
     "name": "تماشا",
-    "tvg_id": "",
+    "tvg_id": "Tamasha.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/N2ZjYjI0ZWFmMDdhZTk0MTljZjg5NDI1MjVhYzFjNThiNWU4NDVlMjJlYTI4MWRkMjI1Mjc2YmJmN2FiMzVjYw/default",
     "telewebion_slug": "hdtest",
@@ -65,7 +65,7 @@
   },
   {
     "name": "پویا",
-    "tvg_id": "",
+    "tvg_id": "PooyaTV.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/Y2U2NGUwOTYxMjczYzIwNjQwNDEzMzI0YTY0OWRlYjQ2NTU4NjYyYzg5MjIwOWZkZTUyOGE1ZmRiNjMwZjA4ZA/default",
     "telewebion_slug": "pooya",
@@ -73,7 +73,7 @@
   },
   {
     "name": "IFilm",
-    "tvg_id": "",
+    "tvg_id": "iFilmPersian.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/NTgyNmRjMzlhMGY4MmUwNGNjZDJiMjM4OTEwNjMxNTRmMjA5Mjc1N2FiYWY2MGEzOGVkZTg1NWM0Yzc5YzU4Mw/default",
     "telewebion_slug": "ifilm",
@@ -81,7 +81,7 @@
   },
   {
     "name": "نمایش",
-    "tvg_id": "",
+    "tvg_id": "NamayeshTV.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/cf874981-6dbe-4a64-b6c1-41c715714b34/default",
     "telewebion_slug": "namayesh",
@@ -89,7 +89,7 @@
   },
   {
     "name": "شبکه تهران",
-    "tvg_id": "",
+    "tvg_id": "TehranTV.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/NzQyZGZmZmI2MTlkZmYxZTdkMzFjNmVlYzY3MzdmNTJkNzZmYTZkOGYxM2U5YjJmMjk2NGQyMDhmZWMyYjY2Yw/default",
     "telewebion_slug": "tehran",
@@ -97,7 +97,7 @@
   },
   {
     "name": "مستند",
-    "tvg_id": "",
+    "tvg_id": "IRIBMostanad.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/NmI1OTM5YTljNWYxNjBhNTEyNDE4ZmYwY2FhODY1MzQwMWI4N2VmOTc5MmVhYTg5YmIwZDlmZDJhZmZjMTc2ZQ/default",
     "telewebion_slug": "mostanad",
@@ -113,7 +113,7 @@
   },
   {
     "name": "آموزش",
-    "tvg_id": "",
+    "tvg_id": "AmouzeshTV.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/80849bee-6fb3-4e82-8047-da2ead8b61bf/default",
     "telewebion_slug": "amouzesh",
@@ -121,7 +121,7 @@
   },
   {
     "name": "سلامت",
-    "tvg_id": "",
+    "tvg_id": "SalamatTV.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/b24edd34-d2ef-4c18-9f95-7978c719ead6/default",
     "telewebion_slug": "salamat",
@@ -129,7 +129,7 @@
   },
   {
     "name": "افق",
-    "tvg_id": "",
+    "tvg_id": "OfoghTV.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/OTc3YjJkNzk0MmJjMjkxMTRmNjk2MmNhNTdiNGNkNjMxNjE2NWU1ZDI5MzlhMjI0MzZiYzljNDVkMjRkZTkxMA/default",
     "telewebion_slug": "ofogh",
@@ -137,7 +137,7 @@
   },
   {
     "name": "امید",
-    "tvg_id": "",
+    "tvg_id": "IRIBOmid.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/NzRjZTk4ZmFjMGNlNzMzMjM2N2JjYWE1YTFmYmVkOTMzYTVmNzgzNzk1ZGZlMDJiMGM5NzU1YTM3NDkyZmY0Zg/default",
     "telewebion_slug": "omid",
@@ -145,7 +145,7 @@
   },
   {
     "name": "فراتر",
-    "tvg_id": "",
+    "tvg_id": "IRIBUHD.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/6495b89d-0463-4544-9f09-0321b26ad116/default",
     "telewebion_slug": "faratar",
@@ -153,7 +153,7 @@
   },
   {
     "name": "خبر 2",
-    "tvg_id": "",
+    "tvg_id": "IRINN2.ir",
     "group": "سراسری",
     "logo": "https://static.telewebion.ir/channelsLogo/0a85d80d-6380-4fe4-b23f-23a2615a411e/default",
     "telewebion_slug": "irinn2",
@@ -161,7 +161,7 @@
   },
   {
     "name": "آذربایجان غربی",
-    "tvg_id": "",
+    "tvg_id": "WestAzerbaijanTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/b1a30927-c269-4c05-a02f-d6056d59eae7/default",
     "telewebion_slug": "azarbayjangharbi",
@@ -169,7 +169,7 @@
   },
   {
     "name": "سهند",
-    "tvg_id": "",
+    "tvg_id": "SahandTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/NjQ0MTQyODE5ZTYzZmZjNTliNTBmY2I2NDk1MjczM2JlOTk1NTljYWExODY0ZjFiMWU0OTZiY2Y4OTc4MjQ4MQ/default",
     "telewebion_slug": "sahand",
@@ -177,7 +177,7 @@
   },
   {
     "name": "البرز",
-    "tvg_id": "",
+    "tvg_id": "AlborzTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/f38a5e88-f85d-4b1e-a102-74b0889cae33/default",
     "telewebion_slug": "alborz",
@@ -185,7 +185,7 @@
   },
   {
     "name": "اصفهان",
-    "tvg_id": "",
+    "tvg_id": "IsfahanTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/YTM3Zjk1NjI2NDljM2Q0NjA3ZGY2OGJkMTFhNDU4MjRmOWFkZDc5MGMwYThjZTVjN2UxYWQ0MWEwOTFlNGNkOQ/default",
     "telewebion_slug": "esfahan",
@@ -193,7 +193,7 @@
   },
   {
     "name": "سبلان",
-    "tvg_id": "",
+    "tvg_id": "SabalanTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/Njg3ZWFiNjYzNzc4ZWE3MmVhZjUyMDFmNzFkZGY5NGNiNGUyN2UyZjgwY2I3ZGUxZWMxM2M4ZjYzYWEwODgzZQ/default",
     "telewebion_slug": "sabalan",
@@ -201,7 +201,7 @@
   },
   {
     "name": "ایلام",
-    "tvg_id": "",
+    "tvg_id": "IlamTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/ZjZmYWFkMDdlY2Q1Nzg1OGI5YTEzNjk2NDBjODc4Njk1YzNiY2U5ODRmODRkNDA1Mzk4M2IwNzY3MjIwMzQ2MQ/default",
     "telewebion_slug": "ilam",
@@ -209,7 +209,7 @@
   },
   {
     "name": "بوشهر",
-    "tvg_id": "",
+    "tvg_id": "BoushehrTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/Y2NmODlmYjdiOWM0MTVmMGU0ZjM5NGEwOGIxMDliZjg0MjhmMTU3MDNlNzViZDJjNDMzNWQ2OTkzNzc0N2MxZA/default",
     "telewebion_slug": "bushehr",
@@ -225,7 +225,7 @@
   },
   {
     "name": "آبادان",
-    "tvg_id": "",
+    "tvg_id": "AbadanTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/Y2ZmOWFkZDdhNmJjNzE1NjM3OTk3ZGQ1NGJlOTM0NWUzODUyZWUxZDdhYjg4YWM5ZDUwMzllMTJhNjkyOWRjNg/default",
     "telewebion_slug": "abadan",
@@ -233,7 +233,7 @@
   },
   {
     "name": "خراسان رضوی",
-    "tvg_id": "",
+    "tvg_id": "KhorasanRazaviTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/YzExZDIzZDJmOTQyMDMzYTdmMThiY2U2YTk5ZTA1NjBkOTc4ZjNiMGVhNDQ4YjI0YTkxOTE4NmQyYzQ1NjRlYw/default",
     "telewebion_slug": "khorasanrazavi",
@@ -249,7 +249,7 @@
   },
   {
     "name": "خلیج فارس",
-    "tvg_id": "",
+    "tvg_id": "KhalijeFarsTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/OWNlMTMxMzA4YTA2Y2NjZDhiMGVhNmQwYzE2YTc2OGI2ZTQ3MTRlYmU5ZjFhOWMzNzU4YmNkYTlkOWI1NmQ3Yg/default",
     "telewebion_slug": "khalijefars",
@@ -265,7 +265,7 @@
   },
   {
     "name": "اشراق",
-    "tvg_id": "",
+    "tvg_id": "EshraghNetwork.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/Yjc3NjRhMGJiZWJiNTk1ZDM5MDU3ODZlMTcyNmQ1YjMxMDkyNWVhYzYyNzQ4NDQ5MzM2OTFjZTEzMWU4NmMzNQ/default",
     "telewebion_slug": "eshragh",
@@ -273,7 +273,7 @@
   },
   {
     "name": "سمنان",
-    "tvg_id": "",
+    "tvg_id": "SemnanTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/OTM3YWVhYmU4NDgzOWRlMWY1ZTI0ODYyNzgyOWJiZGFkOWU5NzBjMjQ2NDY2ZWQ0MmFjZGQ2MjRkOGNiMWEzOQ/default",
     "telewebion_slug": "semnan",
@@ -281,7 +281,7 @@
   },
   {
     "name": "هامون",
-    "tvg_id": "",
+    "tvg_id": "HamoonTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/ZTY4OThmNTUxNmNhZmNlOThjMzk0MzYyZDBlMWVkNTg1MGJkZGRiMTdmYzNlNDY0ZGM1ZTc5NTU4OGE1NDc3MQ/default",
     "telewebion_slug": "hamoon",
@@ -289,7 +289,7 @@
   },
   {
     "name": "فارس",
-    "tvg_id": "",
+    "tvg_id": "FarsTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/177dcbe7-db46-45cb-956c-784bde0b4a2e/default",
     "telewebion_slug": "fars",
@@ -297,7 +297,7 @@
   },
   {
     "name": "قزوین",
-    "tvg_id": "",
+    "tvg_id": "QazvinTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/NzFjZGViYWEzZjFkYjVkZTc2MDE0NzBjZDA5N2E5YjZmNDFmNmI0YzA1YzgxMjQ0Y2U5MDQ1MmE5ODdiNzAwMw/default",
     "telewebion_slug": "qazvin",
@@ -321,7 +321,7 @@
   },
   {
     "name": "کرمان",
-    "tvg_id": "",
+    "tvg_id": "KermanTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/ODE1YWIxNjcxYTU1NWM2YmJkYmRkNzE5OGJiOTQ0YmEyNzhjMDBkMGU2N2MwOTlhMGFjYzZhYjc1MjRjM2E5OA/default",
     "telewebion_slug": "kerman",
@@ -329,7 +329,7 @@
   },
   {
     "name": "زاگرس",
-    "tvg_id": "",
+    "tvg_id": "ZagrosTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/ZDcwNjM3MjMwODE0MzdlNDQ5YTEzNTZjMGE5MzMwNjBkOTcwOTRmNDE3YmZmMmQxNGM2MDI5MjI2MWFlZWM5MA/default",
     "telewebion_slug": "zagros",
@@ -337,7 +337,7 @@
   },
   {
     "name": "دنا",
-    "tvg_id": "",
+    "tvg_id": "DenaTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/ODZhMTE0Y2FmNzk4MzIxMTVhY2UxNjI0ZGY5MmI3Y2NhMzY3ZDE3ZDA4MjgzYmZhZTU2ODhjYmUyOGQ2ZTUzNw/default",
     "telewebion_slug": "dena",
@@ -345,7 +345,7 @@
   },
   {
     "name": "کیش",
-    "tvg_id": "",
+    "tvg_id": "KishTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/NWI5MDUzZTJhOTZlOThmOTgzZDQyMmNiYzVlYjhiZGUyOWY3OTg2NDM5YjUwOWVmMDU3OGEwYjVjZDQ0NjU2NQ/default",
     "telewebion_slug": "kish",
@@ -361,7 +361,7 @@
   },
   {
     "name": "باران",
-    "tvg_id": "",
+    "tvg_id": "BaranTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/ZGM5ODhlYWY4NTE4YWRiMDg1OTk2Yzg4OWI1ODc1YWNmYzhhM2VkNThiYmM2ZjczM2U0Njk4OWU4N2Q4ZWQ3Zg/default",
     "telewebion_slug": "baran",
@@ -369,7 +369,7 @@
   },
   {
     "name": "کردستان",
-    "tvg_id": "",
+    "tvg_id": "KordestanTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/ZTFiYWUwYTkzZmQ3OWU3Y2VmMzgwYTBiMGRjZTE5ZmFkOTUwNmY0N2JkNWNlZDRkMDZiMmQzYzhkOTZmZjIwNw/default",
     "telewebion_slug": "kordestan",
@@ -377,7 +377,7 @@
   },
   {
     "name": "یزد",
-    "tvg_id": "",
+    "tvg_id": "YazdTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/MmVhYzA4YWU1NTkxMmIzNTE1MWY2MmM4YTE5OWQyMzRjZDViM2JhMWQ2MGU1NTIxMzNjMzYzNjYzYjMyYjMxOQ/default",
     "telewebion_slug": "taban",
@@ -393,7 +393,7 @@
   },
   {
     "name": "آفتاب",
-    "tvg_id": "",
+    "tvg_id": "AftabTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/86b54cc3-4955-46c6-a0f5-9db1fe1160ae/default",
     "telewebion_slug": "aftab",
@@ -401,7 +401,7 @@
   },
   {
     "name": "مهاباد",
-    "tvg_id": "",
+    "tvg_id": "MahabadTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/YmQyYmI3ZGY1YWQ4YjViODgyZGM5ZTQyOTI4NmM2MzBmNWMzMjM1MzQ2ZWYwMDg4NjQ1M2JiNTFiNjA3YjM2Zg/default",
     "telewebion_slug": "mahabad",
@@ -409,7 +409,7 @@
   },
   {
     "name": "همدان",
-    "tvg_id": "",
+    "tvg_id": "HamedanTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/NTlmNTJkOGUyOTMwZjAxNmJhODAwMjdmYTkxNzM4NTIyZjg2ZWI4YTc4MTUzOThkMGEzNTI5N2ZkZjM0YTY3Ng/default",
     "telewebion_slug": "sina",
@@ -417,7 +417,7 @@
   },
   {
     "name": "خاوران",
-    "tvg_id": "",
+    "tvg_id": "KhavaranTV.ir",
     "group": "استانی",
     "logo": "https://static.telewebion.ir/channelsLogo/NWE2YjUwNDhlMTYwM2U4MjdjNjRhY2E0Yjg0NGYzMGYwMzBjN2E5OTNjNWViMjRhNWFlMWI0OTYwOWVmZGVhMA/default",
     "telewebion_slug": "khavaran",
@@ -465,7 +465,7 @@
   },
   {
     "name": "رویا",
-    "tvg_id": "",
+    "tvg_id": "RoyaTV.ir",
     "group": "تلوبیون",
     "logo": "https://static.telewebion.ir/channelsLogo/0e3d7425-1a1b-47c4-b020-2e09a5fc2598/default",
     "telewebion_slug": "iribu",
@@ -489,7 +489,7 @@
   },
   {
     "name": "کارون",
-    "tvg_id": "",
+    "tvg_id": "KaroonTV.ir",
     "group": "تلوبیون",
     "logo": "https://static.telewebion.ir/channelsLogo/448a8dca-ab58-4533-8d71-ad74b8812c79/default",
     "telewebion_slug": "karoon",
