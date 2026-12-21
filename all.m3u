@@ -580,98 +580,38 @@ https://ncdn.telewebion.ir/javaneh/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Tamasha.ir@SD",Tamasha (1080p) group-title="کانال‌های ایرانی"
 https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Tekyemadahi.ir@SD",Tekyemadahi group-title="کانال‌های ایرانی"
-https://ncdn.telewebion.ir/tekyemadahi/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="4Afghanistan.fr@SD",4 Afghanistan group-title="کانال‌های ایرانی"
-https://4afghls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="ArvanTV.ir@SD",Arvan TV group-title="کانال‌های ایرانی"
-https://arvhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="ArvanTV.ir@SD",Arvan TV group-title="کانال‌های ایرانی"
-https://me2hls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="AtrinaTV.ir@SD",Atrina TV group-title="کانال‌های ایرانی"
-https://atrihls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="BravoFarsiTV.ir@SD",Bravo Farsi TV (360p) group-title="کانال‌های ایرانی"
-https://bravoohls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="CafeTradeTV.ir@SD",Cafe Trade TV group-title="کانال‌های ایرانی"
-https://cafetradehls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="DatisTV.ir@SD",Datis TV group-title="کانال‌های ایرانی"
-https://ronhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="FX1.ir@SD",FX TV 1 group-title="کانال‌های ایرانی"
-https://fxtvhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="HomePlus.ir@SD",Home Plus group-title="کانال‌های ایرانی"
-https://homeplushls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="ICCplus.us@SD",ICC Plus (1080p) group-title="کانال‌های ایرانی"
-https://icchls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="IranNama.fr@SD",Iran Nama group-title="کانال‌های ایرانی"
-https://iran613hls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="KhalijTV.ir@HD",Khalij TV group-title="کانال‌های ایرانی"
-https://khalijhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="NewFlix.ir@SD",Newflix group-title="کانال‌های ایرانی"
-https://newfhls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="OmideIranTV.us@SD",Omide Iran group-title="کانال‌های ایرانی"
 https://oitnhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="Tapesh2.us@SD",Tapesh 2 group-title="کانال‌های ایرانی"
-https://maxtvhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="HispanTV.ir@SD",Hispan TV group-title="کانال‌های ایرانی"
-https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="HodHodFarsiTV.ir@SD",HodHod Farsi TV (1080p) group-title="کانال‌های ایرانی"
-https://northtelecom.b-cdn.net/hodhodtv.m3u8
 
-#EXTINF:-1 tvg-id="IranPress.ir@SD",Iran Press group-title="کانال‌های ایرانی"
-https://live.presstv.ir/hls/presstv_5_482/index.m3u8
 
-#EXTINF:-1 tvg-id="PooyaTV.ir@SD",Pooya TV group-title="کانال‌های ایرانی"
-https://tgn.bozztv.com/eshgtv-dvrfl05/gin-iribpooya/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="SNNTV.ir@SD",SNN TV [Not 24/7] group-title="کانال‌های ایرانی"
-https://live2.snn.ir/hls/snn2_hd720/index.m3u8
 
-#EXTINF:-1 tvg-id="WiseHumanTv.ir@HD",WiseHumanTv (1080p) group-title="کانال‌های ایرانی"
-https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="YourTimeTV.ir@SD",YourTime TV group-title="کانال‌های ایرانی"
-https://hls.yourtime.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="YourTimeTV.ir@SD",YourTime TV group-title="کانال‌های ایرانی"
 https://live.yourtime.tv/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="IRIB1.ir@SD",IRIB 1 (576p) group-title="کانال‌های ایرانی"
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_1/index.m3u8
 
-#EXTINF:-1 tvg-id="IRIB2.ir@SD",IRIB 2 (1082p) group-title="کانال‌های ایرانی"
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8
 
-#EXTINF:-1 tvg-id="IRIB3.ir@SD",IRIB 3 (1082p) group-title="کانال‌های ایرانی"
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8
 
-#EXTINF:-1 tvg-id="IRIB4.ir@SD",IRIB 4 (576p) group-title="کانال‌های ایرانی"
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8
 
-#EXTINF:-1 tvg-id="Nasim.ir@SD",Nasim (576p) group-title="کانال‌های ایرانی"
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_5/index.m3u8
 
-#EXTINF:-1 tvg-id="Tamasha.ir@SD",Tamasha (1082p) group-title="کانال‌های ایرانی"
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8
 
-#EXTINF:-1 tvg-id="IRIBOmid.ir@SD",IRIB Omid (1082p) group-title="کانال‌های ایرانی"
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8
 
-#EXTINF:-1 tvg-id="NamayeshTV.ir@SD",Namayesh TV (576p) group-title="کانال‌های ایرانی"
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8
