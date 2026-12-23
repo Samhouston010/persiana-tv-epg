@@ -180,10 +180,6 @@ https://ncdn.telewebion.ir/negarestan/live/playlist.m3u8
 https://ncdn.telewebion.ir/makran/live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="کاسپین" tvg-logo="https://static.telewebion.ir/channelsLogo/bfd64daa-7e88-429c-a74c-d17eabda48e3/default" group-title="تلوبیون",کاسپین
 https://ncdn.telewebion.ir/caspian/live/playlist.m3u8
-#EXTINF:-1 tvg-id="family" tvg-name="Family" tvg-logo="https://www.persianagroup.tv/assets/logos/family.png" group-title="پرشیانا",Family
-https://familyhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="series" tvg-name="Series" tvg-logo="https://www.persianagroup.tv/assets/logos/series.png" group-title="پرشیانا",Series
-https://onehls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="cinema" tvg-name="Cinema" tvg-logo="https://www.persianagroup.tv/assets/logos/cinema.png" group-title="پرشیانا",Cinema
 https://cinehls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="korea" tvg-name="Korea" tvg-logo="https://www.persianagroup.tv/assets/logos/korea.png" group-title="پرشیانا",Korea
@@ -208,8 +204,6 @@ https://junhls.persiana.live/hls/stream.m3u8
 https://fighthls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="music" tvg-name="Music" tvg-logo="https://www.persianagroup.tv/assets/logos/music.png" group-title="پرشیانا",Music
 https://musichls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="nostalgia" tvg-name="Nostalgia" tvg-logo="https://www.persianagroup.tv/assets/logos/nostalgia.png" group-title="پرشیانا",Nostalgia
-https://noshls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="folk" tvg-name="Folk" tvg-logo="https://www.persianagroup.tv/assets/logos/folk.png" group-title="پرشیانا",سنتی
 https://sonhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="setmix" tvg-name="SetMix" tvg-logo="https://www.persianagroup.tv/assets/logos/setmix.png" group-title="پرشیانا",SetMix
@@ -260,10 +254,6 @@ https://iptv.tapesh.tv/tapeshiran/playlist.m3u8
 https://pmchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="PMC Royale" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/pmc.default.svg" group-title="شبکه‌های فارسی",PMC Royale
 https://pmcrohls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Radio Javan TV" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/radiojavan.default.svg" group-title="شبکه‌های فارسی",رادیو جوان TV
-https://rjtvhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Avang TV" tvg-logo="https://www.parsatv.com/index_files/channels/avang.png" group-title="شبکه‌های فارسی",آوانگ
-https://hls.avang.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sun Music" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/sunmusic.default.png" group-title="شبکه‌های فارسی",سان موزیک
 https://hls.sunmusic.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Iran International Radio" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/iraninternationalradio.default.png" group-title="رادیو فارسی",رادیو ایران اینترنشنال
