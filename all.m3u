@@ -1,7 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/Samhouston010/sepehr-irib-epg/main/sepehr.xml.gz"
 
-
-
 #EXTINF:-1 tvg-id="cinema" tvg-name="Cinema" tvg-logo="https://www.persianagroup.tv/assets/logos/cinema.png" group-title="پرشیانا",Cinema
 https://cinehls.persiana.live/hls/stream.m3u8
 
@@ -37,7 +35,6 @@ https://fighthls.persiana.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="music" tvg-name="Music" tvg-logo="https://www.persianagroup.tv/assets/logos/music.png" group-title="پرشیانا",Music
 https://musichls.persiana.live/hls/stream.m3u8
-
 
 #EXTINF:-1 tvg-id="folk" tvg-name="Folk" tvg-logo="https://www.persianagroup.tv/assets/logos/folk.png" group-title="پرشیانا",سنتی
 https://sonhls.persiana.live/hls/stream.m3u8
@@ -113,8 +110,6 @@ https://pmchls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="PMC Royale" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/pmc.default.svg" group-title="شبکه‌های فارسی",PMC Royale
 https://pmcrohls.wns.live/hls/stream.m3u8
-
-
 
 #EXTINF:-1 tvg-id="" tvg-name="Sun Music" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/sunmusic.default.png" group-title="شبکه‌های فارسی",سان موزیک
 https://hls.sunmusic.live/hls/stream.m3u8
@@ -482,7 +477,6 @@ https://komhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="KurdChannel.iq@SD",Kurd Channel group-title="کانال‌های ایرانی"
 https://kurdchhls.wns.live/hls/stream.m3u8
 
-
 #EXTINF:-1 tvg-id="MTC.us@SD",MTC TV group-title="کانال‌های ایرانی"
 https://mtchls.wns.live/hls/stream.m3u8
 
@@ -526,7 +520,7 @@ https://live.asil.tv/asiltv/index.m3u8
 https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MohabatTV.ir@SD",Mohabat TV (540p) group-title="کانال‌های ایرانی"
-http://204.11.235.251:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
+https://mohabathls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="MohabatTV.ir@SD",Mohabat TV (540p) group-title="کانال‌های ایرانی"
 https://5acf9f9415a10.streamlock.net/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
@@ -558,11 +552,8 @@ https://live.presstv.co.uk/hls/ifilmen.m3u8
 #EXTINF:-1 tvg-id="OmideIranTV.us@SD",Omide Iran group-title="کانال‌های ایرانی"
 https://oitnhls.wns.live/hls/stream.m3u8
 
-
 #EXTINF:-1 tvg-id="Tamasha.ir@SD",Tamasha (1080p) group-title="کانال‌های ایرانی"
 https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
-
-
 
 #EXTINF:-1 tvg-id="IRIB1.ir@SD",IRIB 1 (576p) group-title="کانال‌های ایرانی"
 http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_1/index.m3u8
@@ -588,24 +579,91 @@ http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8
 #EXTINF:-1 tvg-id="NamayeshTV.ir@SD",Namayesh TV (576p) group-title="کانال‌های ایرانی"
 http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8
 
-# === Iranian Channels - iptv-org - 2026-12-22 22:46 UTC ===
+# === Film & Music - iptv-org - 2026-12-23 04:58 UTC ===
+#EXTINF:-1 tvg-id="AfraSeries.ir@SD",Afra Series group-title="فیلم و موسیقی"
+https://afrashls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="AVASeries.ir@SD",AVA Series group-title="فیلم و موسیقی"
+https://avaserieshls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="AVAFamily.ir@SD",AVA Family group-title="فیلم و موسیقی"
+https://familyhls.avatv.live/hls/stream.m3u8
 
+# === Iranian Channels - iptv-org - 2026-12-23 04:58 UTC ===
+#EXTINF:-1 tvg-id="PooyaTVPlus.ir@SD",Pooya TV Plus (576p) group-title="کانال‌های ایرانی"
+https://ncdn.telewebion.ir/javaneh/live/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Tekyemadahi.ir@SD",Tekyemadahi group-title="کانال‌های ایرانی"
+https://ncdn.telewebion.ir/tekyemadahi/live/playlist.m3u8
 
+#EXTINF:-1 tvg-id="4Afghanistan.fr@SD",4 Afghanistan group-title="کانال‌های ایرانی"
+https://4afghls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="ArvanTV.ir@SD",Arvan TV group-title="کانال‌های ایرانی"
+https://arvhls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="ArvanTV.ir@SD",Arvan TV group-title="کانال‌های ایرانی"
+https://me2hls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="AtrinaTV.ir@SD",Atrina TV group-title="کانال‌های ایرانی"
+https://atrihls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="BravoFarsiTV.ir@SD",Bravo Farsi TV (360p) group-title="کانال‌های ایرانی"
+https://bravoohls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="CafeTradeTV.ir@SD",Cafe Trade TV group-title="کانال‌های ایرانی"
+https://cafetradehls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="DatisTV.ir@SD",Datis TV group-title="کانال‌های ایرانی"
+https://ronhls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="FX1.ir@SD",FX TV 1 group-title="کانال‌های ایرانی"
+https://fxtvhls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="HomePlus.ir@SD",Home Plus group-title="کانال‌های ایرانی"
+https://homeplushls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="ICCplus.us@SD",ICC Plus (1080p) group-title="کانال‌های ایرانی"
+https://icchls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="IranNama.fr@SD",Iran Nama group-title="کانال‌های ایرانی"
+https://iran613hls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="KhalijTV.ir@HD",Khalij TV group-title="کانال‌های ایرانی"
+https://khalijhls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="NewFlix.ir@SD",Newflix group-title="کانال‌های ایرانی"
+https://newfhls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="Tapesh2.us@SD",Tapesh 2 group-title="کانال‌های ایرانی"
+https://maxtvhls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="HispanTV.ir@SD",Hispan TV group-title="کانال‌های ایرانی"
+https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="HodHodFarsiTV.ir@SD",HodHod Farsi TV (1080p) group-title="کانال‌های ایرانی"
+https://northtelecom.b-cdn.net/hodhodtv.m3u8
+
+#EXTINF:-1 tvg-id="IranJewishTV.ir@SD",Iran Jewish TV (720p) group-title="کانال‌های ایرانی"
+http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="IranPress.ir@SD",Iran Press group-title="کانال‌های ایرانی"
+https://live.presstv.ir/hls/presstv_5_482/index.m3u8
+
+#EXTINF:-1 tvg-id="PooyaTV.ir@SD",Pooya TV group-title="کانال‌های ایرانی"
+https://tgn.bozztv.com/eshgtv-dvrfl05/gin-iribpooya/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="RasoulallahTv.ir@HD",RasoulallahTv (1080p) group-title="کانال‌های ایرانی"
+https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SNNTV.ir@SD",SNN TV [Not 24/7] group-title="کانال‌های ایرانی"
+https://live2.snn.ir/hls/snn2_hd720/index.m3u8
+
+#EXTINF:-1 tvg-id="WiseHumanTv.ir@HD",WiseHumanTv (1080p) group-title="کانال‌های ایرانی"
+https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="YourTimeTV.ir@SD",YourTime TV group-title="کانال‌های ایرانی"
+https://hls.yourtime.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="YourTimeTV.ir@SD",YourTime TV group-title="کانال‌های ایرانی"
+https://live.yourtime.tv/hls/stream.m3u8
