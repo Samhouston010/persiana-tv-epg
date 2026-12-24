@@ -432,30 +432,6 @@
     "sepehr_channel_id": null
   },
   {
-    "name": "تلوبیون اسپرت 1",
-    "tvg_id": "",
-    "group": "تلوبیون",
-    "logo": "https://static.telewebion.ir/channelsLogo/7bc81b96-3a06-4d5a-9349-a3ed837e3f0f/default",
-    "telewebion_slug": "sport1",
-    "sepehr_channel_id": null
-  },
-  {
-    "name": "تلوبیون اسپرت 2",
-    "tvg_id": "",
-    "group": "تلوبیون",
-    "logo": "https://static.telewebion.ir/channelsLogo/1e069759-9dc0-47bd-b95c-9ea1891849ee/default",
-    "telewebion_slug": "sport2",
-    "sepehr_channel_id": null
-  },
-  {
-    "name": "تلوبیون اسپرت 3",
-    "tvg_id": "",
-    "group": "تلوبیون",
-    "logo": "https://static.telewebion.ir/channelsLogo/b3f16501-cca7-415c-8069-79de502eeeba/default",
-    "telewebion_slug": "sport3",
-    "sepehr_channel_id": null
-  },
-  {
     "name": "آرا",
     "tvg_id": "",
     "group": "تلوبیون",
@@ -517,6 +493,30 @@
     "group": "تلوبیون",
     "logo": "https://static.telewebion.ir/channelsLogo/448a8dca-ab58-4533-8d71-ad74b8812c79/default",
     "telewebion_slug": "karoon",
+    "sepehr_channel_id": null
+  },
+  {
+    "name": "تلوبیون اسپرت 1",
+    "tvg_id": "",
+    "group": "تلوبیون",
+    "logo": "https://static.telewebion.ir/channelsLogo/7bc81b96-3a06-4d5a-9349-a3ed837e3f0f/default",
+    "telewebion_slug": "sport1",
+    "sepehr_channel_id": null
+  },
+  {
+    "name": "تلوبیون اسپرت 2",
+    "tvg_id": "",
+    "group": "تلوبیون",
+    "logo": "https://static.telewebion.ir/channelsLogo/1e069759-9dc0-47bd-b95c-9ea1891849ee/default",
+    "telewebion_slug": "sport2",
+    "sepehr_channel_id": null
+  },
+  {
+    "name": "تلوبیون اسپرت 3",
+    "tvg_id": "",
+    "group": "تلوبیون",
+    "logo": "https://static.telewebion.ir/channelsLogo/b3f16501-cca7-415c-8069-79de502eeeba/default",
+    "telewebion_slug": "sport3",
     "sepehr_channel_id": null
   },
   {
@@ -717,14 +717,6 @@
     "group": "تلوبیون",
     "logo": "https://static.telewebion.ir/channelsLogo/bfd64daa-7e88-429c-a74c-d17eabda48e3/default",
     "telewebion_slug": "caspian",
-    "sepehr_channel_id": null
-  },
-  {
-    "name": "انرژی",
-    "tvg_id": "",
-    "group": "تلوبیون",
-    "logo": "https://static.telewebion.ir/channelsLogo/channelsLogo/8acc9f6f-b71e-40e9-8fbf-bd826eaf0138/default",
-    "telewebion_slug": "energy",
     "sepehr_channel_id": null
   }
 ]
