@@ -598,48 +598,18 @@ http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
 https://live.yourtime.tv/hls/stream.m3u8
 
 # === Film & Music - iptv-org - 2026-12-27 12:44 UTC ===
-#EXTINF:-1 tvg-id="AfraSeries.ir@SD",Afra Series group-title="فیلم و موسیقی"
-https://afrashls.wns.live/hls/stream.m3u8
 
 # === Iranian Channels - iptv-org - 2026-12-27 12:44 UTC ===
-#EXTINF:-1 tvg-id="4Afghanistan.fr@SD",4 Afghanistan group-title="کانال‌های ایرانی"
-https://4afghls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="ArvanTV.ir@SD",Arvan TV group-title="کانال‌های ایرانی"
-https://arvhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="ArvanTV.ir@SD",Arvan TV group-title="کانال‌های ایرانی"
-https://me2hls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="AtrinaTV.ir@SD",Atrina TV group-title="کانال‌های ایرانی"
-https://atrihls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="BravoFarsiTV.ir@SD",Bravo Farsi TV (360p) group-title="کانال‌های ایرانی"
-https://bravoohls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="CafeTradeTV.ir@SD",Cafe Trade TV group-title="کانال‌های ایرانی"
-https://cafetradehls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="DatisTV.ir@SD",Datis TV group-title="کانال‌های ایرانی"
-https://ronhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="FX1.ir@SD",FX TV 1 group-title="کانال‌های ایرانی"
-https://fxtvhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="HomePlus.ir@SD",Home Plus group-title="کانال‌های ایرانی"
-https://homeplushls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="ICCplus.us@SD",ICC Plus (1080p) group-title="کانال‌های ایرانی"
-https://icchls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="IranNama.fr@SD",Iran Nama group-title="کانال‌های ایرانی"
-https://iran613hls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="KhalijTV.ir@HD",Khalij TV group-title="کانال‌های ایرانی"
-https://khalijhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="NewFlix.ir@SD",Newflix group-title="کانال‌های ایرانی"
-https://newfhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="Tapesh2.us@SD",Tapesh 2 group-title="کانال‌های ایرانی"
-https://maxtvhls.wns.live/hls/stream.m3u8
