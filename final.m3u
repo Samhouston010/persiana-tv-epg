@@ -354,3 +354,5 @@ https://live.presstv.co.uk/hls/ifilmar.m3u8
 https://live.presstv.co.uk/hls/ifilmen.m3u8
 #EXTINF:-1 tvg-id="AVASeries.ir@SD",AVA Series group-title="فیلم و موسیقی"
 https://avaserieshls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AVAFamily.ir@SD",AVA Family (1080p) group-title="فیلم و موسیقی"
+https://familyhls.avatv.live/hls/stream.m3u8
