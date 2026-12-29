@@ -180,6 +180,8 @@ https://ncdn.telewebion.ir/negarestan/live/playlist.m3u8
 https://ncdn.telewebion.ir/makran/live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="کاسپین" tvg-logo="https://static.telewebion.ir/channelsLogo/bfd64daa-7e88-429c-a74c-d17eabda48e3/default" group-title="تلوبیون",کاسپین
 https://ncdn.telewebion.ir/caspian/live/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="انرژی" tvg-logo="https://static.telewebion.ir/channelsLogo/channelsLogo/8acc9f6f-b71e-40e9-8fbf-bd826eaf0138/default" group-title="تلوبیون",انرژی
+https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8
 #EXTINF:-1 tvg-id="cinema" tvg-name="Cinema" tvg-logo="https://www.persianagroup.tv/assets/logos/cinema.png" group-title="پرشیانا",Cinema
 https://cinehls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="korea" tvg-name="Korea" tvg-logo="https://www.persianagroup.tv/assets/logos/korea.png" group-title="پرشیانا",Korea
