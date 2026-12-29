@@ -102,8 +102,6 @@ https://t2hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="4U TV" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/4utv.default.png" group-title="شبکه‌های فارسی",4U TV
 https://hls.4utv.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Tapesh Iran" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/tapesh2.default.png" group-title="شبکه‌های فارسی",تپش ایران
-https://iptv.tapesh.tv/tapeshiran/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="PMC" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/pmc.default.svg" group-title="شبکه‌های فارسی",PMC
 https://pmchls.wns.live/hls/stream.m3u8
@@ -540,8 +538,6 @@ https://live.presstv.co.uk/hls/ifilmar.m3u8
 #EXTINF:-1 tvg-id="iFilmEnglish.ir@SD",iFilm English group-title="فیلم و موسیقی"
 https://live.presstv.co.uk/hls/ifilmen.m3u8
 
-#EXTINF:-1 tvg-id="OmideIranTV.us@SD",Omide Iran group-title="کانال‌های ایرانی"
-https://oitnhls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="AVASeries.ir@SD",AVA Series group-title="فیلم و موسیقی"
 https://avaserieshls.wns.live/hls/stream.m3u8
