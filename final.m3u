@@ -348,3 +348,13 @@ https://metafilmhls.wns.live/hls/stream.m3u8
 https://avaserieshls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AVAFamily.ir@SD",AVA Family (1080p) group-title="فیلم و موسیقی"
 https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="AfraSeries.ir@SD",Afra Series group-title="فیلم و موسیقی"
+https://afrashls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="iFilm2.ir@SD",iFilm 2 group-title="فیلم و موسیقی"
+https://live.presstv.co.uk/hls/ifilm2.m3u8
+#EXTINF:-1 tvg-id="iFilmArabic.ir@SD",iFilm Arabic group-title="فیلم و موسیقی"
+https://live.presstv.co.uk/hls/ifilmar.m3u8
+#EXTINF:-1 tvg-id="iFilmEnglish.ir@SD",iFilm English group-title="فیلم و موسیقی"
+https://live.presstv.co.uk/hls/ifilmen.m3u8
+#EXTINF:-1 tvg-id="iFilmPersian.ir@SD",iFilm Persian group-title="فیلم و موسیقی"
+https://live.presstv.co.uk/hls/ifilmfa.m3u8
